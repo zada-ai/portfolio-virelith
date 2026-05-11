@@ -5,6 +5,6 @@ export default function robots() {
       allow: "/",
       disallow: "/admin",
     },
-    sitemap: "https://virelith.com/sitemap.xml",
+    sitemap: "https://portfolio-virelith.vercel.app/sitemap.xml",
   };
 }
