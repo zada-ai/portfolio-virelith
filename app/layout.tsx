@@ -29,6 +29,9 @@ export const metadata: Metadata = {
     "Digital Solutions",
   ],
   creator: "Virelith",
+  verification: {
+    google: "C1L-yqnmSLDDJI6pyI6VBWy5YWPF8TOZnOdq-V4Mcfc",
+  },
   openGraph: {
     type: "website",
     locale: "en_US",
