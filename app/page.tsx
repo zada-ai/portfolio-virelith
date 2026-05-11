@@ -12,7 +12,7 @@ const rajdhani = Rajdhani({
 import Services from "./Service/page";
 import { useState, useEffect } from "react";
 export default function Home() {
-  const [dots, setDots] = useState([]);
+  const [dots, setDots] = useState<{top: number, left: number}[]>([]);
 
   useEffect(() => {
     const newDots = [...Array(180)].map(() => ({

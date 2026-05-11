@@ -6,7 +6,7 @@ export default function Footer() {
   const router = useRouter();
   const pathname = usePathname();
 
-  const handleNavClick = (sectionId) => {
+  const handleNavClick = (sectionId: string) => {
     if (pathname === "/") {
       // Already on home page, just scroll
       setTimeout(() => {

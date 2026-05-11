@@ -3,7 +3,13 @@
 import { useState, useEffect } from "react";
 
 export default function Services() {
-  const [active, setActive] = useState(null);
+  const [active, setActive] = useState<{
+    title: string;
+    icon: string;
+    image: string;
+    desc: string;
+    details: string;
+  } | null>(null);
 
   const services = [
     {

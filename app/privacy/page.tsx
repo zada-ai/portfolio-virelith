@@ -11,7 +11,7 @@ const rajdhani = Rajdhani({
 });
 
 export default function PrivacyPolicy() {
-  const [dots, setDots] = useState([]);
+  const [dots, setDots] = useState<{top: number, left: number}[]>([]);
 
   useEffect(() => {
     const newDots = [...Array(180)].map(() => ({

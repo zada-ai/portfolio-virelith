@@ -14,7 +14,7 @@ export default function Navbar() {
   const router = useRouter();
   const pathname = usePathname();
 
-  const handleNavClick = (sectionId) => {
+  const handleNavClick = (sectionId: string) => {
     setOpen(false);
     
     if (pathname === "/") {
