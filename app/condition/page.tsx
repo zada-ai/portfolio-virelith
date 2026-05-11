@@ -11,7 +11,7 @@ const rajdhani = Rajdhani({
 });
 
 export default function TermsConditions() {
- const [dots, setDots] = useState([]);
+ const [dots, setDots] = useState<{ top: number; left: number; }[]>([]);
 
   useEffect(() => {       const newDots = [...Array(180)].map(() => ({
       top: Math.random() * 100,

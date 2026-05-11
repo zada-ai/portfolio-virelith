@@ -82,7 +82,7 @@ export default function Services() {
 
   // ESC key close modal
   useEffect(() => {
-    const handleKeyDown = (e) => {
+    const handleKeyDown = (e: KeyboardEvent) => {
       if (e.key === "Escape") setActive(null);
     };
     window.addEventListener("keydown", handleKeyDown);
